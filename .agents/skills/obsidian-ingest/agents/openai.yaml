@@ -1,0 +1,7 @@
+interface:
+  display_name: "Obsidian 知识摄入"
+  short_description: "分析指定 Inbox 来源，经判断检查点后摄取到 Wiki"
+  default_prompt: "使用 $obsidian-ingest 分析指定的 Obsidian Inbox 来源，只讨论需要我判断的问题，再把耐久知识写入 Wiki。"
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Me 深度盘问"
+  short_description: "通过依赖决策树持续盘问，直到形成共同理解"
+policy:
+  allow_implicit_invocation: false

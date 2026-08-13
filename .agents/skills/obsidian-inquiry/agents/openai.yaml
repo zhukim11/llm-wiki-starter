@@ -1,0 +1,7 @@
+interface:
+  display_name: "Obsidian 知识查询"
+  short_description: "分层查询 LLM Wiki，区分已知、候选解释与缺失证据"
+  default_prompt: "使用 $obsidian-inquiry 从 LLM Wiki 回答这个问题，默认不写入 Vault；必要时分开呈现已知结论、候选解释与缺失证据。"
+
+policy:
+  allow_implicit_invocation: false
